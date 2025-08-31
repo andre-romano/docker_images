@@ -6,7 +6,7 @@ ARG DEBIAN_VERSION=12
 FROM debian:${DEBIAN_VERSION}-slim AS build
 
 # BUILD FROM SOURCE:
-ARG MOZJPEG_VERSION=v4.1.1
+ARG APP_VERSION=v4.1.1
 
 RUN --mount=type=cache,target=/var/cache/apt \
     --mount=type=cache,target=/var/lib/apt/lists \    
@@ -30,7 +30,7 @@ RUN --mount=type=cache,target=/var/cache/apt \
     && echo "Building mozjpeg ..." \
     && git clone https://github.com/mozilla/mozjpeg.git /tmp/build \
     && cd /tmp/build \
-    && git checkout ${MOZJPEG_VERSION} \
+    && git checkout ${APP_VERSION} \
     && mkdir build && cd build \
     && cmake -G"Unix Makefiles" \
     -DCMAKE_INSTALL_PREFIX=/usr/local \

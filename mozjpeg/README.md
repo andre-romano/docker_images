@@ -1,6 +1,6 @@
 # mozjpeg
 
-Builds mozjpeg binaries from source
+Builds ``mozjpeg`` binaries from source
 
 ## Usage
 
