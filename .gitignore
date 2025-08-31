@@ -1,0 +1,12 @@
+.venv
+venv
+__pycache__
+node_modules
+build
+dist
+*.log
+*.log.*
+*.pyc
+*.swp
+.DS_Store
+Thumbs.db
