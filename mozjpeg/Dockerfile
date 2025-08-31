@@ -9,10 +9,10 @@ FROM debian:${DEBIAN_VERSION}-slim AS build
 ARG APP_VERSION=v4.1.1
 
 RUN --mount=type=cache,target=/var/cache/apt \
-    --mount=type=cache,target=/var/lib/apt/lists \    
+    --mount=type=cache,target=/var/lib/apt/lists \
     --mount=type=cache,target=/tmp/build \
-    apt-get update \    
-    && echo "Installing dependencies ..." \    
+    apt-get update \
+    && echo "Installing dependencies ..." \
     && apt-get install -y --no-install-recommends \
     ca-certificates \
     git \
